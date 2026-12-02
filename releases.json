@@ -3,6 +3,19 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.68",
+   "date": "2026-12-02T07:06:50+00:00",
+   "size": 57896182,
+   "sha256": "7b09133718a0b80f4b7c1cacd01a807bb7626b3ea83c9ca1df3ea30e1fe5b46b",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.68/pvp-counter.apk",
+   "notes": [
+    "ポケモンGOの音で、相手の通常技を数えられるように（「ポケモンGOの音で数える」をオン）",
+    "このアプリの個体値チェッカーは、別のアプリ「個体値チェッカー」になりました（GONOTE のアプリのページから）",
+    "自動で数えるときのずれを減らしました（通常技が替わったとき・相手のHPバーの読み取り）"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.51",
    "date": "2026-11-24T15:24:07+00:00",
    "size": 56796695,
