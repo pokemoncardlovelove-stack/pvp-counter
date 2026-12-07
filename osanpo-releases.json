@@ -3,6 +3,17 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app/osanpo",
  "releases": [
   {
+   "version": "0.1.73",
+   "date": "2026-12-07T17:03:06+00:00",
+   "size": 54405119,
+   "sha256": "301ad67fcc51dbc9667a6ca4526c9b98e21a0e6af0fbff905b36e8afea1db8b0",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/osanpo-v0.1.73/osanpo.apk",
+   "notes": [
+    "おさんぽおこうサポート：サイトの住所を gonote.net にしました・ポケモンの絵の取り先を変えました"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.1.53",
    "date": "2026-11-24T15:29:30+00:00",
    "size": 54405119,
