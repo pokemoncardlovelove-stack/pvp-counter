@@ -3,6 +3,19 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.73",
+   "date": "2026-12-07T17:02:46+00:00",
+   "size": 57929014,
+   "sha256": "b391bb219447aef6f6a22b5b278be1cbd1d0276d6981d7d10701db0204346fc7",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.73/pvp-counter.apk",
+   "notes": [
+    "ポケモンGOと一緒に使ったときの重さを減らしました（対戦していないあいだは画面の読み取りを減らします）",
+    "調査用の記録が、アプリが止められても残るようにしました（次に開いたときに保存します）",
+    "サイトの住所を gonote.net にしました・ポケモンの絵の取り先を変えました"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.68",
    "date": "2026-12-02T07:06:50+00:00",
    "size": 57896182,
