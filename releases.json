@@ -3,6 +3,20 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.79",
+   "date": "2026-12-08T13:41:35+00:00",
+   "size": 58005450,
+   "sha256": "5ace512a35dc2476b10739e91e8fa7ded4b276d3056f381ac150f3ab3f509cb8",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.79/pvp-counter.apk",
+   "notes": [
+    "英語のポケモンGOでも使えるようになりました（画面も英語に。言語は起動の画面で選べます）",
+    "記録だけのモードを追加しました（相手の3体と勝敗をGONOTEに記録。回数は出しません）",
+    "ゲージ技の表示を読む範囲を広げ、2行に折り返した「〜を使った！」も読めるようにしました",
+    "音で数えるとき、音が聞こえなければパネルで知らせるようにしました"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.73",
    "date": "2026-12-07T17:02:46+00:00",
    "size": 57929014,
