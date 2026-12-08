@@ -3,6 +3,17 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.82",
+   "date": "2026-12-08T15:11:57+00:00",
+   "size": 58021834,
+   "sha256": "d51d6456c0df28e427c8cfd9966ad20ad17f4f394664329ea5618781e029dac4",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.82/pvp-counter.apk",
+   "notes": [
+    "対戦のあと、相手がメガ・ゲンシだったことも選べるようにしました"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.79",
    "date": "2026-12-08T13:41:35+00:00",
    "size": 58005450,
