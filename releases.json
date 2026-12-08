@@ -3,6 +3,26 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.92",
+   "date": "2026-12-08T17:01:59+00:00",
+   "size": 58103754,
+   "sha256": "585d915368913691c4647c81082ab83c25860fc665953ca67e3e3cd9ba2db7c1",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.92/pvp-counter.apk",
+   "notes": [
+    "ログインしていなくても勝敗をためて、GONOTEに登録したらまとめて保存するようにしました",
+    "アプリからGONOTEに登録できるようにしました（Google・Discord・メール）",
+    "対戦で読めた3体から、GONOTEのパーティを作れるようにしました",
+    "はじめて開いたときに、使い方の案内を出すようにしました（音の設定も）"
+   ],
+   "notes_en": [
+    "Battles are now kept on your phone when you're logged out, and saved to GoNote when you sign up",
+    "You can now sign up for GoNote from the app (Google, Discord or email)",
+    "You can now make a GoNote party from the 3 Pokémon read in your battle",
+    "A short guide now shows the first time you open the app (including the sound settings)"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.82",
    "date": "2026-12-08T15:11:57+00:00",
    "size": 58021834,
