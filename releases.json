@@ -3,6 +3,24 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.98",
+   "date": "2026-12-09T06:33:14+00:00",
+   "size": 67149775,
+   "sha256": "8842f0ec8eb18eb95366428f6143478ef908462b9d49dcf50694d181ef4fbc7e",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.98/pvp-counter.apk",
+   "notes": [
+    "新しい版のお知らせを改善しました",
+    "開始の画面を新しくしました",
+    "最初の画面を分かりやすくしました（設定と使い方は別の画面へ）"
+   ],
+   "notes_en": [
+    "Improved update notices",
+    "Updated the start screen",
+    "Simplified the main screen (settings and help moved to their own screens)"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.92",
    "date": "2026-12-08T17:01:59+00:00",
    "size": 58103754,
@@ -184,5 +202,6 @@
    ],
    "prerelease": true
   }
- ]
+ ],
+ "min_version": "0.2.98"
 }
