@@ -3,6 +3,20 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app/iv",
  "releases": [
   {
+   "version": "0.1.98",
+   "date": "2026-12-09T06:33:24+00:00",
+   "size": 56711376,
+   "sha256": "6add4d2c45941bb58ebcd062c78ee9f4a05f88b8b291dd1bcf693153a1be02bb",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/iv-v0.1.98/iv.apk",
+   "notes": [
+    "細かな修正"
+   ],
+   "notes_en": [
+    "Minor fixes"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.1.92",
    "date": "2026-12-08T17:02:11+00:00",
    "size": 56711376,
