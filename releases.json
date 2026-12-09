@@ -3,6 +3,20 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.104",
+   "date": "2026-12-09T11:08:05+00:00",
+   "size": 67149771,
+   "sha256": "4bda758bc055de56f6fa2c58b55e9e40ba70f2e15d07f18e6ffdfd92c8dbf418",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.104/pvp-counter.apk",
+   "notes": [
+    "パネルが自分のHPバーに重なったときも⚠を出すようにしました（音で数えるとき）"
+   ],
+   "notes_en": [
+    "Shows a ⚠ when the panel covers your own HP bar (when counting by sound)"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.101",
    "date": "2026-12-09T08:16:47+00:00",
    "size": 67149771,
