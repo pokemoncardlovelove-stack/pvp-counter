@@ -3,6 +3,22 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.101",
+   "date": "2026-12-09T08:16:47+00:00",
+   "size": 67149771,
+   "sha256": "6a4b9c7919031a4d32fe59b81de6aed2f1909f86915eb942b8ff741514b6b6a3",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.101/pvp-counter.apk",
+   "notes": [
+    "記録だけのモードは、対戦中はボタン1つだけにしました（始まりは自動・終わったらタップ）",
+    "記録だけのモードでも、勝敗を選ぶときは名前のパネルを出すようにしました"
+   ],
+   "notes_en": [
+    "Record-only mode now shows just one button during battles (starts automatically, tap when done)",
+    "Record-only mode shows the opponent names again while you choose the result"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.98",
    "date": "2026-12-09T06:33:14+00:00",
    "size": 67149775,
