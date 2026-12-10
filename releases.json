@@ -3,6 +3,20 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.108",
+   "date": "2026-12-10T06:40:50+00:00",
+   "size": 67850044,
+   "sha256": "633aa578afb30b2f1c2b071135dd829371815f7bdd60e302a91d43c0d65a5e70",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.108/pvp-counter.apk",
+   "notes": [
+    "韓国語・繁体字のポケモンGOに対応しました（アプリの画面も韓国語・繁体字に）"
+   ],
+   "notes_en": [
+    "Supports Pokémon GO in Korean and Traditional Chinese (app screens too)"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.104",
    "date": "2026-12-09T11:08:05+00:00",
    "size": 67149771,
