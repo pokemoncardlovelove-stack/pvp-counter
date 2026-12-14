@@ -3,6 +3,28 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.117",
+   "date": "2026-12-14T08:40:51+00:00",
+   "size": 67954400,
+   "sha256": "2bf8969689c724035239efb39c8702cea38451df2b6bc1344d810e9b7f8547cf",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.117/pvp-counter.apk",
+   "notes": [
+    "パネルを名前のすぐ下に置けるようにしました（どこに置いても⚠が出ていたのを直しました）",
+    "相手のポケモンの姿（ニューラとヒスイのすがたなど）を、技の音で見分けるようにしました",
+    "数え方を選べるようにしました（最初は「5」の上に小さく 1・2・3 と増える形。設定の「回数の数え方」で減らす形にも）",
+    "アローラなどの姿を、相手のタイプのアイコンとゲージ技の名前でも自動で見分けるようにしました",
+    "GONOTEの要望箱に返信が届いたら、最初の画面でお知らせして読めるようにしました"
+   ],
+   "notes_en": [
+    "The panel now fits right under the names (the ⚠ no longer shows wherever you put it)",
+    "The opponent's form (e.g. Sneasel vs. Hisuian Sneasel) is now told apart by its move sounds",
+    "Choose how counts are shown: count up (small 1, 2, 3 above the total, default) or count down (3, 2, ",
+    "Regional forms (Alolan etc.) are now also told apart automatically by the opponent's type icons and ",
+    "Shows replies to your GoNote feedback on the start screen"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.108",
    "date": "2026-12-10T06:40:50+00:00",
    "size": 67850044,
