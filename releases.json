@@ -3,6 +3,20 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.119",
+   "date": "2026-12-16T04:14:07+00:00",
+   "size": 67954768,
+   "sha256": "e08918f52ef08cfe0974bea807a5902ebca05831517ce8b9746b55e0d9a57c42",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.119/pvp-counter.apk",
+   "notes": [
+    "モード「技・姿だけ」を追加：音で相手の通常技と姿を見分け、回数は数えない"
+   ],
+   "notes_en": [
+    "New \"Moves & forms\" mode: detects the opponent's fast move and form by sound, without counting"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.117",
    "date": "2026-12-14T08:40:51+00:00",
    "size": 67954400,
