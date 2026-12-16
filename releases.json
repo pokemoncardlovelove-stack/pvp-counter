@@ -3,6 +3,20 @@
  "page": "https://pokemon-go-battle-tracker.vercel.app/app",
  "releases": [
   {
+   "version": "0.2.122",
+   "date": "2026-12-16T10:22:20+00:00",
+   "size": 67954768,
+   "sha256": "9d58b8c5415555e338c12a83cb7415d3c037405f08e2fa5e51168ff57e527cdf",
+   "url": "https://github.com/pokemoncardlovelove-stack/pvp-counter/releases/download/v0.2.122/pvp-counter.apk",
+   "notes": [
+    "相手の技カウントが途中で戻らないように／撃てる技が何発分たまっているか表示"
+   ],
+   "notes_en": [
+    "Counts no longer jump back mid-battle; shows how many charged moves are stored"
+   ],
+   "prerelease": true
+  },
+  {
    "version": "0.2.119",
    "date": "2026-12-16T04:14:07+00:00",
    "size": 67954768,
